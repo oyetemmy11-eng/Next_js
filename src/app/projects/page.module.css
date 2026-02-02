@@ -1,0 +1,61 @@
+.projectsSection {
+    padding: 8rem 2rem;
+    min-height: 100vh;
+}
+
+.title {
+    font-size: 3rem;
+    margin-bottom: 4rem;
+    text-align: center;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.card {
+    background: var(--surface-1);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.2s, border-color 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: var(--primary);
+}
+
+.cardImage {
+    width: 100%;
+    height: 200px;
+    background: var(--surface-2);
+    /* Placeholder for image */
+    object-fit: cover;
+}
+
+.cardContent {
+    padding: 1.5rem;
+}
+
+.projectTitle {
+    font-size: 1.25rem;
+    margin-bottom: 0.5rem;
+    color: #fff;
+}
+
+.projectDesc {
+    font-size: 0.9rem;
+    color: #a1a1aa;
+    margin-bottom: 1.5rem;
+}
+
+.projectLink {
+    color: var(--primary);
+    font-size: 0.9rem;
+    font-weight: 500;
+}
